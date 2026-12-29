@@ -1,1 +1,37 @@
 
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Marés Místicas</title>
+<link rel="stylesheet" href="styles/interface.css">
+</head>
+<body>
+<div id="hud">Carregando…</div>
+<div id="view"><div id="mn" hidden></div><button id="talk" hidden></button><canvas id="mini" width="200" height="200"></canvas><div id="brief"></div><div id="mis"></div><div id="boss"></div><div id="toast"></div><div id="flash"></div><div id="joy"><div id="knob"></div></div><div id="rl" hidden><div id="card"><div id="win"><div id="reel"></div></div><h2 id="fn"></h2><p id="fr"></p><p>Comum 40%, Incomum 27%, Raro 18%, Épico 9%, Lendário 4,5%, Mítico 1,5%</p><button id="ok">Equipar</button> <button id="keep">Guardar</button></div></div></div>
+<div id="bar"><button id="b1">Poder 1</button><button id="b2">Poder 2</button><button id="b4">Poder 3</button><button id="b3">Chute</button><button id="bj">Pular</button><button id="bd">Dash</button><button id="bg">Defesa</button><button id="b9">Mítico</button><button id="b10">Lâmina</button><button id="b11">Guardar</button><button id="b5">Rajada</button><button id="b6">Voar</button><button id="b7">Ferro</button><button id="b8">Domínio</button><button id="b0">Golpes</button></div>
+<div id="top"><button id="bf">Fruta 100</button><button id="bw">Espada 80</button><button id="bi">Inventário</button><button id="bz">🔍</button><button id="bs">Menu</button></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/GLTFLoader.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/postprocessing/EffectComposer.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/postprocessing/RenderPass.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/postprocessing/ShaderPass.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/shaders/CopyShader.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/shaders/LuminosityHighPassShader.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/postprocessing/UnrealBloomPass.js"></script>
+<script src="assets/sounds/sons.js"></script>
+<script src="assets/textures/icones.js"></script>
+<script src="assets/models/modelos.js"></script>
+<script src="assets/animations/animacoes.js"></script>
+<script src="scripts/player.js"></script>
+<script src="scripts/combat.js"></script>
+<script src="scripts/fruits.js"></script>
+<script src="scripts/abilities.js"></script>
+<script src="scripts/npcs.js"></script>
+<script src="scripts/bosses.js"></script>
+<script src="scripts/quests.js"></script>
+<script src="scripts/inventory.js"></script>
+<script src="scripts/main.js"></script>
+</body>
+</html>
